@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "736661301971",
+    "project_id": "softbill-8c7f5",
+    "storage_bucket": "softbill-8c7f5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:736661301971:android:72d139af253a2d5ce74226",
+        "android_client_info": {
+          "package_name": "com.muflih.softbill"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC57lYLKRomuRp_cWDja-VvrD7S6d3HUkc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:736661301971:android:df330b8f232e9130e74226",
+        "android_client_info": {
+          "package_name": "com.muflih.softserve"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC57lYLKRomuRp_cWDja-VvrD7S6d3HUkc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
